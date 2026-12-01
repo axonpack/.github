@@ -6,7 +6,7 @@
 
 Free, open source tools and libraries for React and React Native.
 
-**[Website](https://axonpack.github.io)** · [Documentation](https://axonpack.github.io/docs) · [npm](https://www.npmjs.com/org/axonpack)
+**[Website](https://axonpack.dev)** · [Documentation](https://axonpack.dev/docs) · [npm](https://www.npmjs.com/org/axonpack)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/axonpack/axonpack/blob/main/LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/axonpack/axonpack/blob/main/CONTRIBUTING.md)
@@ -23,9 +23,11 @@ own, and installing one never brings in another. All of it is MIT.
 
 | Package | What it does | Version |
 | --- | --- | --- |
-| [`@axonpack/expo-devtools`](https://axonpack.github.io/docs/expo-devtools) | Browser-style devtools inside your app: network, console, performance, storage and crashes | [![npm](https://img.shields.io/npm/v/@axonpack/expo-devtools.svg)](https://www.npmjs.com/package/@axonpack/expo-devtools) |
-| [`@axonpack/react-native-devtools-tab`](https://axonpack.github.io/docs/react-native-devtools-tab) | A tab of your own in React Native DevTools, drawn from a component that runs in the app | [![npm](https://img.shields.io/npm/v/@axonpack/react-native-devtools-tab.svg)](https://www.npmjs.com/package/@axonpack/react-native-devtools-tab) |
-| [`@axonpack/react-pretty-print`](https://axonpack.github.io/docs/react-pretty-print) | Collapsible JSON and XML trees and a syntax highlighter, for React and React Native | [![npm](https://img.shields.io/npm/v/@axonpack/react-pretty-print.svg)](https://www.npmjs.com/package/@axonpack/react-pretty-print) |
+| [`@axonpack/expo-devtools`](https://axonpack.dev/docs/expo-devtools) | Browser-style devtools inside your app: network, console, performance, storage and crashes | [![npm](https://img.shields.io/npm/v/@axonpack/expo-devtools.svg)](https://www.npmjs.com/package/@axonpack/expo-devtools) |
+| [`@axonpack/react-native-devtools-tab`](https://axonpack.dev/docs/react-native-devtools-tab) | A tab of your own in React Native DevTools, with a two-way channel to the running app | [![npm](https://img.shields.io/npm/v/@axonpack/react-native-devtools-tab.svg)](https://www.npmjs.com/package/@axonpack/react-native-devtools-tab) |
+| [`@axonpack/react-pretty-print`](https://axonpack.dev/docs/react-pretty-print) | Collapsible JSON and XML trees and a syntax highlighter, for React and React Native | [![npm](https://img.shields.io/npm/v/@axonpack/react-pretty-print.svg)](https://www.npmjs.com/package/@axonpack/react-pretty-print) |
+| [`@axonpack/in-app-updates`](https://axonpack.dev/docs/in-app-updates) | Checks the App Store and Google Play for a newer version and prompts the user to update, with optional forced updates | [![npm](https://img.shields.io/npm/v/@axonpack/in-app-updates.svg)](https://www.npmjs.com/package/@axonpack/in-app-updates) |
+| [`@axonpack/preview`](https://axonpack.dev/docs/preview) | Over-the-air PR previews for Expo: publish a JS bundle per branch to your own S3-compatible bucket and switch to it inside the installed app, no native rebuild | [![npm](https://img.shields.io/npm/v/@axonpack/preview.svg)](https://www.npmjs.com/package/@axonpack/preview) |
 
 ## Getting involved
 
